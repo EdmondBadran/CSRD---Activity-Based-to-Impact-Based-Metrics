@@ -1,5 +1,7 @@
 # impact-shift
 
+![tests](https://github.com/EdmondBadran/CSRD---Activity-Based-to-Impact-Based-Metrics/actions/workflows/tests.yml/badge.svg)
+
 A small command-line tool for moving ESRS S2 and S3 reporting from **activity KPIs**
 ("we ran 40 audits") to **impact KPIs** ("the share of households near the mill with safe
 drinking water went from 61% to 78%").
@@ -83,10 +85,21 @@ priority 3 or above, which is a placeholder: set your own with `--threshold`.
 Python 3.11 or newer. No runtime dependencies.
 
 ```
-pip install -e .
+git clone https://github.com/EdmondBadran/CSRD---Activity-Based-to-Impact-Based-Metrics.git impact-shift
+cd impact-shift
+python -m venv .venv
+```
+
+Activate the environment (`.venv\Scripts\activate` on Windows, `source .venv/bin/activate`
+on macOS and Linux), then:
+
+```
+pip install .
 ```
 
 ## Use
+
+Try it on the sample data first:
 
 ```
 impact-shift audit data/sample_kpis.csv
@@ -96,6 +109,14 @@ impact-shift report --kpis data/sample_kpis.csv --impacts data/sample_impacts.cs
 
 `python -m impact_shift ...` works too. Every command accepts `-o file.md` and
 `--catalog my_catalog.toml`.
+
+### On your own data
+
+1. Copy `data/sample_kpis.csv` and `data/sample_impacts.csv` and replace the rows with yours
+   (the columns are described under [Input files](#input-files)).
+2. Run `impact-shift report --kpis my_kpis.csv --impacts my_impacts.csv -o my_report.md`.
+3. Open the Markdown file. Correct any KPI the classifier got wrong with the `level`
+   column, set your own `--threshold`, and run it again.
 
 A full run on the sample data is in [examples/sample_report.md](examples/sample_report.md).
 The headline for the made-up company:
