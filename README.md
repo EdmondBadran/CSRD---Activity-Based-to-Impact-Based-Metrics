@@ -34,9 +34,10 @@ The word is used in two ways, and mixing them up causes most of the confusion.
 - In the **results chain** used by evaluators, "impact" is the top level: a lasting change
   in people's lives.
 
-ESRS does not require impact-level KPIs. S2-5 and S3-5 are about targets for managing
-material impacts and push toward outcome-oriented ones (check the text you report under).
-This tool is for companies that want to get there. It sorts every KPI onto four levels:
+ESRS does not require impact-level KPIs. S2-5 and S3-5 cover the time-bound,
+outcome-oriented targets a company has set, if any, and that is where this tool plugs in.
+ESRS "outcome-oriented" describes targets and is not the same thing as the outcome level
+below. The tool sorts every KPI onto four levels:
 
 | Level | What it counts | Example |
 | --- | --- | --- |
@@ -132,7 +133,8 @@ Impacts (`data/sample_impacts.csv`):
 | human_rights | no | yes or no |
 | people_affected | no | shown in the ranking, not used in the score |
 
-Files saved from Excel (UTF-8 with a BOM, semicolons) load fine. A bad row stops with a
+Files saved from Excel load fine, whether UTF-8 with a BOM, the plain Windows "CSV"
+(Windows-1252), or semicolon-separated. A bad row stops with a
 message naming the file and row.
 
 ## The catalog
@@ -140,7 +142,8 @@ message naming the file and row.
 `src/impact_shift/catalog.toml` is the working definition of impact. It holds 12 topics
 (seven for S3, five for S2) and two indicators per topic, one outcome and one impact, each
 with a unit, the closest ESRS disclosure requirement, the key variables and the evidence.
-Edit it, or point `--catalog` at your own.
+The topics are this tool's own grouping, not the ESRS sub-topic list. Edit it, or point
+`--catalog` at your own.
 
 Two topics, community engagement and community grievances, are marked `process`. ESRS asks
 for them (S3-2, S3-3), and activity KPIs pile up around them, but they are not impacts.
@@ -155,9 +158,9 @@ for them (S3-2, S3-3), and activity KPIs pile up around them, but they are not i
   political rights, both of which ESRS S3 also deals with.
 - **The score is a convention.** The formula and the threshold are choices made here, not
   something ESRS prescribes.
-- **ESRS references are pinned to Set 1** (Delegated Regulation (EU) 2023/2772). The
-  simplified ESRS now being prepared will renumber things, which is why the references live
-  in the catalog and not in the code.
+- **ESRS references are pinned to Set 1** (Delegated Regulation (EU) 2023/2772) as it
+  stood in December 2026. The EU's Omnibus simplification is revising the ESRS, so numbering
+  and wording may change. That is why the references live in the catalog and not in the code.
 - This is a working tool, not assurance or legal advice.
 
 ## Layout

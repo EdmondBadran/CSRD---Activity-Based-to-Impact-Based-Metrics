@@ -69,7 +69,7 @@ Material means priority of at least 3 (a placeholder; set your own).
 
 ### Engagement with communities (S3)
 
-**S3-ENGAGEMENT-2** (impact, ESRS S3-2): Community members who feel safe raising concerns about the mill
+**S3-ENGAGEMENT-2** (impact, ESRS S3-3): Community members who feel safe raising concerns about the mill
 
 - Measures: Share of surveyed community members who say they can raise a concern about the mill without fear of retaliation.
 - Unit: % of respondents
@@ -108,7 +108,7 @@ Material means priority of at least 3 (a placeholder; set your own).
 - Variables: households surveyed; baseline share and date; current share and date; main water source type; share paying for substitute water
 - Evidence: household survey; independent water testing; community monitoring
 
-**S3-WATER-1** (outcome, ESRS S3-5): Effluent samples meeting permit limits on independent testing
+**S3-WATER-1** (outcome, ESRS S3-4): Effluent samples meeting permit limits on independent testing
 
 - Measures: Share of samples, taken by an accredited lab, that meet the permit limits for the pollutants that matter downstream (colour, COD, chromium, and so on).
 - Unit: % of samples
@@ -124,7 +124,7 @@ Material means priority of at least 3 (a placeholder; set your own).
 - Variables: households sampled; baseline income and year; current income; price adjustment used; comparison community
 - Evidence: household income survey; local market price data
 
-**S3-LIVELIHOODS-1** (outcome, ESRS S3-5): Crop and fishery loss claims settled within the agreed time
+**S3-LIVELIHOODS-1** (outcome, ESRS S3-4): Crop and fishery loss claims settled within the agreed time
 
 - Measures: Share of claims from farmers and fishers that were assessed and settled inside the time the company committed to.
 - Unit: % of claims
@@ -140,7 +140,7 @@ Material means priority of at least 3 (a placeholder; set your own).
 - Variables: sample size; baseline share and year; distance bands from the mill; symptom type; comparison group
 - Evidence: community health survey; clinic records
 
-**S3-HEALTH-1** (outcome, ESRS S3-5): Chemical spills and releases that reached beyond the mill boundary
+**S3-HEALTH-1** (outcome, ESRS S3-4): Chemical, noise or dust releases recorded beyond the mill boundary
 
 - Measures: Count of incidents where a chemical, noise or dust release was recorded outside the site, with response time.
 - Unit: incidents per year
@@ -156,7 +156,7 @@ Material means priority of at least 3 (a placeholder; set your own).
 - Variables: households displaced; baseline income and housing; income and housing at 12 and 24 months; land held before and after; vulnerable households (women-headed, elderly)
 - Evidence: resettlement follow-up survey; independent monitor report
 
-**S3-LAND-1** (outcome, ESRS S3-5): Land acquisitions completed with documented consent and compensation paid before works start
+**S3-LAND-1** (outcome, ESRS S3-4): Land acquisitions completed with documented consent and compensation paid before works start
 
 - Measures: Share of acquisitions where signed consent exists and the agreed compensation was paid before construction began.
 - Unit: % of acquisitions
@@ -172,7 +172,7 @@ Material means priority of at least 3 (a placeholder; set your own).
 - Variables: workers sampled; take-home pay with and without overtime; household size; benchmark used; gender breakdown
 - Evidence: worker survey; payroll records
 
-**S2-WAGES-1** (outcome, ESRS S2-5): Supplier mills paying at least the local living-wage benchmark
+**S2-WAGES-1** (outcome, ESRS S2-4): Supplier mills paying at least the local living-wage benchmark
 
 - Measures: Share of supplier mills whose lowest regular wage grade, without overtime, is at or above the chosen living-wage benchmark.
 - Unit: % of mills
@@ -188,7 +188,7 @@ Material means priority of at least 3 (a placeholder; set your own).
 - Variables: survey sample and method; exposure group; baseline share; type of harm; clinic records for cross-check
 - Evidence: worker survey; clinic records
 
-**S2-HEALTHSAFETY-1** (outcome, ESRS S2-5): Lost-time injury rate at supplier mills
+**S2-HEALTHSAFETY-1** (outcome, ESRS S2-4): Lost-time injury rate at supplier mills
 
 - Measures: Injuries that kept a worker off the job, per million hours worked, including contract workers.
 - Unit: per million hours worked
@@ -204,7 +204,7 @@ Material means priority of at least 3 (a placeholder; set your own).
 - Variables: cases identified; age and gender; remediation steps taken; follow-up at 6 and 12 months; school enrolment for children
 - Evidence: case files; follow-up interviews; school records
 
-**S2-FORCED-1** (outcome, ESRS S2-5): Supplier mills charging no recruitment fees to workers
+**S2-FORCED-1** (outcome, ESRS S2-4): Supplier mills charging no recruitment fees to workers
 
 - Measures: Share of mills where checks of recruitment agents, contracts and interviews find no fee passed on to workers and no identity papers held by the employer.
 - Unit: % of mills
@@ -220,7 +220,7 @@ Material means priority of at least 3 (a placeholder; set your own).
 - Variables: population within the radius; baseline rate and year; current rate; comparison community; season
 - Evidence: clinic records; community health survey
 
-**S3-AIR-1** (outcome, ESRS S3-5): Stack and boiler readings within permit limits at mills with nearby settlements
+**S3-AIR-1** (outcome, ESRS S3-4): Stack and boiler readings within permit limits at mills with nearby settlements
 
 - Measures: Share of emission readings at or under the permit limit, for mills with homes inside a set distance.
 - Unit: % of readings

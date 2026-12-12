@@ -55,8 +55,9 @@ like coverage.
 
 **Decision.** `severity = max(scale, scope, irremediability)`. The average only breaks ties.
 
-**Why.** ESRS names the dimensions and gives no formula. A review of the plan pointed out
-that one extreme dimension can make an impact severe on its own.
+**Why.** ESRS names the dimensions and gives no formula. Any one of them can make a harm
+grave on its own (a death is grave even if one person is affected), so one extreme
+dimension should not be averaged away.
 
 **Rejected:** the mean - a permanent harm to a few people (4, 1, 1) averages to 2 and falls
 under any sensible threshold. The product - non-linear and hard to explain. Weights - there
@@ -93,8 +94,8 @@ KPIs cluster around them, so they stay in the catalog, but they are labelled for
 **Decision.** `esrs` is a data field and the catalog names Delegated Regulation (EU)
 2023/2772.
 
-**Why.** The simplified ESRS now being prepared renumber disclosure requirements and
-paragraphs. Data is cheaper to update than code.
+**Why.** The EU's Omnibus simplification is revising the ESRS (as of December 2026), so
+numbering and wording may change. Data is cheaper to update than code.
 
 ## Standard library only, CSV in and Markdown out
 
@@ -106,10 +107,10 @@ sit on top of the same functions later.
 
 ## Built fresh on synthetic data
 
-**Decision.** Nothing from an earlier employer-side attempt is reused. The sample company,
-KPIs and impacts are invented.
+**Decision.** The sample company, KPIs and impacts are invented, and the code is written
+from scratch.
 
-**Why.** The repository is public and the earlier tool belongs to the company.
+**Why.** The repository is public, so nothing in it should come from real company data.
 
 **Whose call.** Edmond chose the textile-mill, communities-near-mills setting.
 

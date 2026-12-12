@@ -54,13 +54,13 @@ Indicator  id, topic, level (outcome|impact), name, measures, unit, esrs,
   then id.
 - **Gaps.** A material impact is a gap when no KPI on its topic classifies as outcome or
   impact. An unclear KPI does not close a gap.
-- **Input.** UTF-8 with or without BOM; comma, semicolon or tab, decided from the header
-  line. Blank lines are skipped. Errors are `InputError` and the command line prints
-  `error: ...` and exits 2.
+- **Input.** UTF-8 with or without BOM, falling back to Windows-1252; comma, semicolon or
+  tab, decided from the header line. Blank lines are skipped. Errors are `InputError`, and
+  the command line prints `error: ...` and exits 2.
 
 ## Status
 
 - **Done:** the three commands, the catalog, sample data, sample report, tests, CI file.
 - **Not done:** positive impacts, financial materiality, Indigenous peoples' rights and
   civil and political rights topics, mapping to the simplified ESRS.
-- **Blocked:** nothing is pushed yet. The GitHub repository URL has to come from Edmond.
+- **Blocked:** nothing.
