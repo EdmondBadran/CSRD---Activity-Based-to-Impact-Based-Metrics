@@ -61,7 +61,7 @@ def _whole(value, field, where, low, high):
 def _count(value, where):
     if not value:
         return None
-    digits = value.replace(" ", "").replace(" ", "").replace(",", "")
+    digits = value.replace(" ", "").replace("\u00a0", "").replace(",", "")
     if not digits.isdigit():
         raise InputError(f"{where}: people_affected must be a whole number, got {value!r}")
     return int(digits)
