@@ -41,7 +41,7 @@ _CUES = {
         r"lost[- ]time",
         r"ltifr",
         r"trir",
-        r"fatalit",
+        r"fatalit(?:y|ies)",
         r"satisfaction",
         r"exceedances?",
         r"pay gap",

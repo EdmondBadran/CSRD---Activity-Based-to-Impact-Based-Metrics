@@ -11,12 +11,24 @@ class InputError(ValueError):
     """Something is wrong in a user's CSV. The message says which file and row."""
 
 
+def _decode(raw, path):
+    try:
+        return raw.decode("utf-8-sig")  # Excel adds a BOM
+    except UnicodeDecodeError:
+        pass
+    try:
+        return raw.decode("cp1252")  # what Excel's plain "CSV" save gives on Windows
+    except UnicodeDecodeError:
+        raise InputError(f"{path.name}: not UTF-8 or Windows-1252 text") from None
+
+
 def _read_rows(path, required):
     path = Path(path)
     try:
-        text = path.read_text(encoding="utf-8-sig")  # Excel adds a BOM
+        raw = path.read_bytes()
     except FileNotFoundError:
         raise InputError(f"{path}: file not found") from None
+    text = _decode(raw, path)
 
     # Excel in Europe saves with semicolons, so look at the header to decide
     first_line = text.split("\n", 1)[0]

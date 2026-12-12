@@ -90,3 +90,9 @@ def test_report_with_nothing_in_it():
     text = build_report([], [], CATALOG, 3)
     assert "No KPIs" in text
     assert "No impacts" in text
+
+
+def test_a_mistyped_topic_is_called_unknown_not_missing():
+    text = "\n".join(audit_lines([kpi("a", "Number of audits", topic="watr")], CATALOG))
+    assert "unknown: watr" in text
+    assert "'watr' is not in the catalog" in text

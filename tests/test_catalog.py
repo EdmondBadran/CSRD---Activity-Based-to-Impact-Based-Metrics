@@ -84,3 +84,10 @@ def test_an_activity_level_indicator_is_rejected(tmp_path):
     )
     with pytest.raises(CatalogError, match="level"):
         load_catalog(path)
+
+
+def test_a_catalog_that_is_not_toml_is_rejected(tmp_path):
+    path = tmp_path / "bad.toml"
+    path.write_text("this is = = not toml", encoding="utf-8")
+    with pytest.raises(CatalogError, match="not valid TOML"):
+        load_catalog(path)

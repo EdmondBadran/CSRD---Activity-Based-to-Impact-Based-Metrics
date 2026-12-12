@@ -56,3 +56,8 @@ def test_override_wins():
     result = classify(kpi("Number of audits", level_override=Level.IMPACT))
     assert result.level == Level.IMPACT
     assert result.cue == "set in input file"
+
+
+@pytest.mark.parametrize("name", ["Number of fatalities", "Work-related fatality"])
+def test_fatalities_are_an_outcome(name):
+    assert classify(kpi(name)).level == Level.OUTCOME

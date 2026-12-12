@@ -27,6 +27,12 @@ def _indicator_text(indicator):
     return f"{indicator.id}: {indicator.name}"
 
 
+def _topic_name(kpi, topic):
+    if topic:
+        return topic.name
+    return f"unknown: {kpi.topic}" if kpi.topic else "no topic"
+
+
 def audit_lines(kpis, catalog):
     results = [(kpi, classify(kpi)) for kpi in kpis]
     total = len(results)
@@ -60,7 +66,7 @@ def audit_lines(kpis, catalog):
                 kpi.standard,
                 _label(classification.level),
                 f'"{classification.cue}"' if classification.cue else "-",
-                topic.name if topic else "no topic",
+                _topic_name(kpi, topic),
                 _next_step(kpi, classification.level, catalog),
             )
         )
@@ -73,6 +79,10 @@ def _next_step(kpi, level, catalog):
         return "already impact-based"
     suggestions = catalog.suggest(kpi)
     if not suggestions:
+        if kpi.topic and catalog.topic(kpi.topic) is None:
+            return f"topic '{kpi.topic}' is not in the catalog"
+        if kpi.topic:
+            return "no indicators for this topic yet"
         return "set a topic in the input file to get a suggestion"
     return _indicator_text(suggestions[0])
 

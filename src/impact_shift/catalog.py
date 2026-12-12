@@ -75,7 +75,10 @@ def load_catalog(path=None):
         text = files("impact_shift").joinpath("catalog.toml").read_text(encoding="utf-8")
     else:
         text = Path(path).read_text(encoding="utf-8")
-    raw = tomllib.loads(text)
+    try:
+        raw = tomllib.loads(text)
+    except tomllib.TOMLDecodeError as problem:
+        raise CatalogError(f"catalog is not valid TOML: {problem}") from None
 
     try:
         topics = tuple(

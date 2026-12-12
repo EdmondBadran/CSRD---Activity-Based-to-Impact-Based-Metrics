@@ -53,3 +53,10 @@ def test_a_custom_catalog_is_used(tmp_path, capsys):
     )
     assert main(["audit", KPIS, "--catalog", str(catalog)]) == 0
     assert "My water topic" in capsys.readouterr().out
+
+
+def test_a_broken_catalog_gives_a_message(tmp_path, capsys):
+    catalog = tmp_path / "broken.toml"
+    catalog.write_text("= = =", encoding="utf-8")
+    assert main(["audit", KPIS, "--catalog", str(catalog)]) == 2
+    assert "not valid TOML" in capsys.readouterr().err
