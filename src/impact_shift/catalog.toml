@@ -1,0 +1,369 @@
+# The catalog is the working definition of "impact" this tool uses.
+#
+# Each topic is something a company can harm or help in its value chain. Each topic has
+# indicators at two levels:
+#   outcome - a changed condition at the supplier or site (permits met, findings fixed)
+#   impact  - a changed condition in the lives of workers or community members, measured
+#             against a baseline for a named group
+#
+# Topics of kind "rights" are the rights and conditions people hold. Topics of kind
+# "process" are things ESRS asks a company to have in place (engagement, remedy). They
+# are here because activity KPIs cluster around them, but they are not impacts themselves.
+#
+# `esrs` is the disclosure requirement an indicator most naturally supports. It is data on
+# purpose: the simplified ESRS now being prepared by EFRAG renumber requirements, so check
+# these against the text you report under. Edit anything in this file.
+
+reference = "ESRS Set 1, Commission Delegated Regulation (EU) 2023/2772"
+
+# ---------------------------------------------------------------- S3: affected communities
+
+[[topic]]
+id = "water"
+standard = "S3"
+kind = "rights"
+name = "Water and sanitation"
+keywords = ["water", "effluent", "wastewater", "discharge", "sanitation", "river"]
+
+[[topic]]
+id = "air"
+standard = "S3"
+kind = "rights"
+name = "Air quality near the mill"
+keywords = ["air quality", "emission", "stack", "boiler", "smoke", "odour", "odor"]
+
+[[topic]]
+id = "land"
+standard = "S3"
+kind = "rights"
+name = "Land-related rights"
+keywords = ["land", "resettlement", "relocation", "displace", "acquisition", "tenure"]
+
+[[topic]]
+id = "community_health"
+standard = "S3"
+kind = "rights"
+name = "Community health and safety"
+keywords = ["community health", "chemical", "spill", "hazardous", "noise", "dust"]
+
+[[topic]]
+id = "livelihoods"
+standard = "S3"
+kind = "rights"
+name = "Livelihoods and food"
+keywords = ["livelihood", "income", "farming", "farmer", "fishing", "fisher", "crop"]
+
+[[topic]]
+id = "community_engagement"
+standard = "S3"
+kind = "process"
+name = "Engagement with communities"
+keywords = ["consultation", "stakeholder", "engagement", "town hall", "community meeting"]
+
+[[topic]]
+id = "community_remedy"
+standard = "S3"
+kind = "process"
+name = "Grievances and remedy for communities"
+keywords = ["grievance", "complaint", "remedy", "remediation"]
+
+[[indicator]]
+id = "S3-WATER-1"
+topic = "water"
+level = "outcome"
+name = "Effluent samples meeting permit limits on independent testing"
+measures = "Share of samples, taken by an accredited lab, that meet the permit limits for the pollutants that matter downstream (colour, COD, chromium, and so on)."
+unit = "% of samples"
+esrs = "S3-5"
+key_variables = ["parameters tested and their limits", "sampling points upstream and downstream of the discharge", "sampling dates", "who took the sample"]
+evidence = ["independent lab reports", "regulator inspection records"]
+
+[[indicator]]
+id = "S3-WATER-2"
+topic = "water"
+level = "impact"
+name = "Households near the mill with year-round access to safe drinking water"
+measures = "Share of households in the affected communities whose main drinking water source passes testing, compared with the earliest baseline available."
+unit = "% of households"
+esrs = "S3-5"
+key_variables = ["households surveyed", "baseline share and date", "current share and date", "main water source type", "share paying for substitute water"]
+evidence = ["household survey", "independent water testing", "community monitoring"]
+
+[[indicator]]
+id = "S3-AIR-1"
+topic = "air"
+level = "outcome"
+name = "Stack and boiler readings within permit limits at mills with nearby settlements"
+measures = "Share of emission readings at or under the permit limit, for mills with homes inside a set distance."
+unit = "% of readings"
+esrs = "S3-5"
+key_variables = ["pollutants measured (particulates, SO2, NOx)", "distance to the nearest settlement", "reading frequency", "continuous or spot measurement"]
+evidence = ["continuous monitoring data", "regulator records"]
+
+[[indicator]]
+id = "S3-AIR-2"
+topic = "air"
+level = "impact"
+name = "Change in respiratory complaints among residents within a set distance of the mill"
+measures = "Rate of respiratory complaints in the exposed population, against its own baseline and against a comparison community away from the mill."
+unit = "cases per 1,000 residents"
+esrs = "S3-5"
+key_variables = ["population within the radius", "baseline rate and year", "current rate", "comparison community", "season"]
+evidence = ["clinic records", "community health survey"]
+
+[[indicator]]
+id = "S3-LAND-1"
+topic = "land"
+level = "outcome"
+name = "Land acquisitions completed with documented consent and compensation paid before works start"
+measures = "Share of acquisitions where signed consent exists and the agreed compensation was paid before construction began."
+unit = "% of acquisitions"
+esrs = "S3-5"
+key_variables = ["parcels and households affected", "consent records", "compensation agreed against paid", "dates of payment and of works"]
+evidence = ["signed agreements", "payment records", "independent review"]
+
+[[indicator]]
+id = "S3-LAND-2"
+topic = "land"
+level = "impact"
+name = "Displaced households with income and housing restored to at least their earlier level"
+measures = "Share of displaced households whose income and housing quality, checked after 12 and 24 months, are back at or above the baseline."
+unit = "% of displaced households"
+esrs = "S3-5"
+key_variables = ["households displaced", "baseline income and housing", "income and housing at 12 and 24 months", "land held before and after", "vulnerable households (women-headed, elderly)"]
+evidence = ["resettlement follow-up survey", "independent monitor report"]
+
+[[indicator]]
+id = "S3-HEALTH-1"
+topic = "community_health"
+level = "outcome"
+name = "Chemical spills and releases that reached beyond the mill boundary"
+measures = "Count of incidents where a chemical, noise or dust release was recorded outside the site, with response time."
+unit = "incidents per year"
+esrs = "S3-5"
+key_variables = ["incident log with date and substance", "distance reached", "people exposed", "hours to contain"]
+evidence = ["incident register", "community reports checked against the register"]
+
+[[indicator]]
+id = "S3-HEALTH-2"
+topic = "community_health"
+level = "impact"
+name = "Residents reporting health symptoms they link to the mill"
+measures = "Share of surveyed residents reporting skin, eye, respiratory or stomach symptoms, split by distance from the mill and compared with a baseline."
+unit = "% of residents surveyed"
+esrs = "S3-5"
+key_variables = ["sample size", "baseline share and year", "distance bands from the mill", "symptom type", "comparison group"]
+evidence = ["community health survey", "clinic records"]
+
+[[indicator]]
+id = "S3-LIVELIHOODS-1"
+topic = "livelihoods"
+level = "outcome"
+name = "Crop and fishery loss claims settled within the agreed time"
+measures = "Share of claims from farmers and fishers that were assessed and settled inside the time the company committed to."
+unit = "% of claims"
+esrs = "S3-5"
+key_variables = ["claims received and settled", "days to settle", "amount paid against assessed loss", "claimant group"]
+evidence = ["claims register", "settlement records"]
+
+[[indicator]]
+id = "S3-LIVELIHOODS-2"
+topic = "livelihoods"
+level = "impact"
+name = "Household income from farming, fishing or local trade near the mill, against baseline"
+measures = "Change in median household income from local livelihoods, adjusted for prices, compared with a similar community away from the mill."
+unit = "% change in median income"
+esrs = "S3-5"
+key_variables = ["households sampled", "baseline income and year", "current income", "price adjustment used", "comparison community"]
+evidence = ["household income survey", "local market price data"]
+
+[[indicator]]
+id = "S3-ENGAGEMENT-1"
+topic = "community_engagement"
+level = "outcome"
+name = "Consulted community members who say their concerns changed a company decision"
+measures = "Share of people consulted who can point to a documented decision that changed because of what they raised."
+unit = "% of respondents"
+esrs = "S3-2"
+key_variables = ["people consulted, by group (women, youth, Indigenous peoples)", "concerns raised", "decisions changed and documented", "feedback survey response rate"]
+evidence = ["consultation records", "decision log", "feedback survey"]
+
+[[indicator]]
+id = "S3-ENGAGEMENT-2"
+topic = "community_engagement"
+level = "impact"
+name = "Community members who feel safe raising concerns about the mill"
+measures = "Share of surveyed community members who say they can raise a concern about the mill without fear of retaliation."
+unit = "% of respondents"
+esrs = "S3-2"
+key_variables = ["survey sample and method (anonymous, run by a third party)", "baseline share", "current share", "reports of retaliation or threats"]
+evidence = ["independent community survey", "incident reports"]
+
+[[indicator]]
+id = "S3-REMEDY-1"
+topic = "community_remedy"
+level = "outcome"
+name = "Community grievances closed with the complainant's agreement"
+measures = "Share of grievances that were closed with the complainant confirming the outcome, rather than closed by the company alone."
+unit = "% of grievances"
+esrs = "S3-3"
+key_variables = ["grievances received and closed", "complainant sign-off", "days to close", "repeat grievances on the same issue", "channel used"]
+evidence = ["grievance register", "complainant confirmations"]
+
+[[indicator]]
+id = "S3-REMEDY-2"
+topic = "community_remedy"
+level = "impact"
+name = "Complainants who say the harm they reported was put right"
+measures = "Share of complainants who, six months after closure, say the harm they reported was put right."
+unit = "% of complainants surveyed"
+esrs = "S3-3"
+key_variables = ["complainants contacted and response rate", "type of harm", "type of remedy (repair, compensation, apology, stop of the activity)", "months since closure"]
+evidence = ["follow-up survey", "grievance register"]
+
+# --------------------------------------------------- S2: workers in the value chain
+
+[[topic]]
+id = "wages"
+standard = "S2"
+kind = "rights"
+name = "Adequate wages"
+keywords = ["wage", "salar", "pay gap", "remuneration", "living wage"]
+
+[[topic]]
+id = "health_safety"
+standard = "S2"
+kind = "rights"
+name = "Health and safety at work"
+keywords = ["injur", "safety", "accident", "ltifr", "fatalit", "ppe"]
+
+[[topic]]
+id = "working_hours"
+standard = "S2"
+kind = "rights"
+name = "Working time"
+keywords = ["overtime", "working hours", "rest day", "shift"]
+
+[[topic]]
+id = "association"
+standard = "S2"
+kind = "rights"
+name = "Freedom of association and collective bargaining"
+keywords = ["union", "collective bargaining", "freedom of association", "worker committee", "worker representative"]
+
+[[topic]]
+id = "forced_child_labour"
+standard = "S2"
+kind = "rights"
+name = "Forced labour and child labour"
+keywords = ["forced labour", "forced labor", "child labour", "child labor", "recruitment fee", "bonded", "trafficking", "young worker"]
+
+[[indicator]]
+id = "S2-WAGES-1"
+topic = "wages"
+level = "outcome"
+name = "Supplier mills paying at least the local living-wage benchmark"
+measures = "Share of supplier mills whose lowest regular wage grade, without overtime, is at or above the chosen living-wage benchmark."
+unit = "% of mills"
+esrs = "S2-5"
+key_variables = ["benchmark used and its year", "lowest wage grade", "overtime share of pay", "payroll sample size"]
+evidence = ["payroll audit", "worker interviews"]
+
+[[indicator]]
+id = "S2-WAGES-2"
+topic = "wages"
+level = "impact"
+name = "Workers whose take-home pay covers the basic needs of their household"
+measures = "Share of sampled workers whose pay, without relying on overtime, reaches the living-wage level for their household size."
+unit = "% of workers"
+esrs = "S2-5"
+key_variables = ["workers sampled", "take-home pay with and without overtime", "household size", "benchmark used", "gender breakdown"]
+evidence = ["worker survey", "payroll records"]
+
+[[indicator]]
+id = "S2-HEALTHSAFETY-1"
+topic = "health_safety"
+level = "outcome"
+name = "Lost-time injury rate at supplier mills"
+measures = "Injuries that kept a worker off the job, per million hours worked, including contract workers."
+unit = "per million hours worked"
+esrs = "S2-5"
+key_variables = ["injuries with lost time", "hours worked", "days lost per injury", "contract workers included"]
+evidence = ["injury register", "clinic logs"]
+
+[[indicator]]
+id = "S2-HEALTHSAFETY-2"
+topic = "health_safety"
+level = "impact"
+name = "Workers reporting no work-related health harm in the last 12 months"
+measures = "Share of sampled workers who report no injury or illness caused by their work, split by exposure group (dyeing, spinning, finishing)."
+unit = "% of workers surveyed"
+esrs = "S2-5"
+key_variables = ["survey sample and method", "exposure group", "baseline share", "type of harm", "clinic records for cross-check"]
+evidence = ["worker survey", "clinic records"]
+
+[[indicator]]
+id = "S2-HOURS-1"
+topic = "working_hours"
+level = "outcome"
+name = "Supplier mills keeping overtime inside legal and code limits"
+measures = "Share of mills where sampled workers' weekly hours, checked against time records and interviews, stay inside the limit."
+unit = "% of mills"
+esrs = "S2-5"
+key_variables = ["weekly hours for a worker sample", "legal and code maximum", "whether overtime was voluntary", "records compared with interviews"]
+evidence = ["time records", "worker interviews"]
+
+[[indicator]]
+id = "S2-HOURS-2"
+topic = "working_hours"
+level = "impact"
+name = "Workers who get a full rest day every week and stay within hour limits"
+measures = "Share of sampled workers who report at least one full rest day a week and weekly hours inside the limit."
+unit = "% of workers"
+esrs = "S2-5"
+key_variables = ["workers sampled", "rest days in the last four weeks", "weekly hours reported", "baseline"]
+evidence = ["worker survey", "time records"]
+
+[[indicator]]
+id = "S2-ASSOCIATION-1"
+topic = "association"
+level = "outcome"
+name = "Supplier mills where workers elect their own representatives"
+measures = "Share of mills with a worker body chosen by workers, not by management, that meets management on a regular schedule."
+unit = "% of mills"
+esrs = "S2-5"
+key_variables = ["type of worker body", "how representatives were chosen", "meetings held", "agreements reached"]
+evidence = ["election records", "meeting minutes", "worker interviews"]
+
+[[indicator]]
+id = "S2-ASSOCIATION-2"
+topic = "association"
+level = "impact"
+name = "Workers who say they can join a union or raise issues without fear"
+measures = "Share of sampled workers who say they can organise or raise a problem without fear of dismissal or punishment."
+unit = "% of workers surveyed"
+esrs = "S2-5"
+key_variables = ["survey sample, run anonymously", "union membership", "dismissals after organising", "baseline share"]
+evidence = ["anonymous worker survey", "dismissal records"]
+
+[[indicator]]
+id = "S2-FORCED-1"
+topic = "forced_child_labour"
+level = "outcome"
+name = "Supplier mills charging no recruitment fees to workers"
+measures = "Share of mills where checks of recruitment agents, contracts and interviews find no fee passed on to workers and no identity papers held by the employer."
+unit = "% of mills"
+esrs = "S2-5"
+key_variables = ["workers recruited through agents", "fees charged", "fees repaid", "identity documents held by employer"]
+evidence = ["agent contracts", "worker interviews", "payment records"]
+
+[[indicator]]
+id = "S2-FORCED-2"
+topic = "forced_child_labour"
+level = "impact"
+name = "People released from forced labour or removed from child labour and still supported after a year"
+measures = "Number of cases found and, of those, the share where a follow-up at 12 months shows the person safe and (for children) back in school."
+unit = "number of people; % followed up at 12 months"
+esrs = "S2-5"
+key_variables = ["cases identified", "age and gender", "remediation steps taken", "follow-up at 6 and 12 months", "school enrolment for children"]
+evidence = ["case files", "follow-up interviews", "school records"]
