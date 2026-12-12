@@ -1,0 +1,12 @@
+id,name,standard,topic,nature,scale,scope,irremediability,likelihood,human_rights,people_affected
+I01,Dye-house effluent reaches the river upstream of three villages,S3,water,actual,3,3,3,,yes,12000
+I02,Boiler smoke and particulates settle on nearby homes,S3,air,actual,2,3,2,,yes,4500
+I03,Finishing plant expansion onto farmland without full compensation,S3,land,actual,3,2,4,,yes,400
+I04,Chemical store failure could contaminate the village well,S3,community_health,potential,4,2,3,2,yes,3000
+I05,Smaller fish catch downstream of the mill,S3,livelihoods,actual,2,2,2,,no,600
+I06,Night-shift generator noise,S3,community_health,actual,1,2,1,,no,800
+I07,Flooded effluent pond in heavy rain,S3,water,potential,3,3,2,2,no,12000
+I08,Wages below the living-wage benchmark at two subcontracted mills,S2,wages,actual,3,3,2,,yes,2400
+I09,Dye-house workers handle chemicals without adequate protection,S2,health_safety,actual,3,2,4,,yes,350
+I10,Overtime in the peak season,S2,working_hours,actual,2,2,1,,no,3000
+I11,Migrant workers charged recruitment fees by agents,S2,forced_child_labour,potential,3,2,3,3,yes,250
